@@ -40,6 +40,8 @@ html {
 }
 
 body {
+    color: #2C2A26;
+    background-color: #F9F6EE;
     font-family: "charter", Georgia, serif;
     margin: 0;
     padding: 1.5rem;
@@ -109,6 +111,7 @@ p {
 a:link {
     color: #0030AD;
     text-decoration: none;
+    border-radius: 6px;
 }
 
 a:visited {
@@ -118,12 +121,9 @@ a:visited {
 
 a:hover,
 a:active {
-    background-color: #f0ddd6;
+    background-color: #E3DAC9;
 }
 
-/* =========================================
-   Dense Taxonomic Notebook Listing
-   ========================================= */
 .taxonomy {
     font-size: 0.9rem;
     line-height: 1.3;
