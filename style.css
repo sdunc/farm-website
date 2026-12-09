@@ -55,7 +55,7 @@ body {
     flex-direction: column;
     max-width: 30rem;
     width: 100%;
-    gap: 0.1rem;
+    gap: 0rem;
     box-sizing: border-box;
 }
 
