@@ -44,7 +44,7 @@ body {
     background-color: #F9F6EE;
     font-family: "charter", Georgia, serif;
     margin: 0;
-    padding: 1.5rem;
+    padding: 1.4rem;
     display: flex;
     justify-content: center;
 }
@@ -53,7 +53,7 @@ body {
 .farm-container {
     display: flex;
     flex-direction: column;
-    max-width: 30rem;
+    max-width: 40rem;
     width: 100%;
     gap: 0rem;
     box-sizing: border-box;
@@ -65,12 +65,13 @@ body {
     align-items: center;
     width: 100%;
     padding: 0;
+    margin-bottom: 0.75em;
 }
 
 .header-left {
     display: flex;
     align-items: center;
-    gap: 1rem;
+    gap: 0.75rem;
 }
 
 .logo {
@@ -104,8 +105,10 @@ h1 {
 
 p {
     font-size: clamp(1.125rem, 1.5vw + 0.8rem, 1.3rem);
-    line-height: 1.3;
+    line-height: 1.1;
     text-align: left;
+    margin-block-start: 0.75em;
+    margin-block-end: 0.75em;
 }
 
 a:link {
@@ -164,4 +167,41 @@ a:active {
     font-variant: small-caps;
     font-feature-settings: "smcp" 1;
     letter-spacing: 0.02em;
+}
+
+.field-photo {
+  margin: 0.75rem 0;
+}
+
+.field-photo img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.field-photo figcaption {
+  margin-top: 0.4rem;
+  font-size: 0.85rem;
+  font-style: italic;
+  color: #593e44; /* matches your garnet palette, or use a muted brown/gray */
+  opacity: 0.85;
+}
+
+.contact-cols {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.5rem;
+  margin-top: 1.25rem;
+  margin-bottom: 1.25rem;
+}
+
+.contact-col p {
+  margin: 0;
+}
+
+@media (max-width: 30rem) {
+  .contact-cols {
+    grid-template-columns: 1fr;
+    gap: 0.75rem;
+  }
 }
