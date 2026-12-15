@@ -205,3 +205,10 @@ a:active {
     gap: 0.5rem;
   }
 }
+
+.footer {
+  display: block;
+  margin: 3em auto;       /* Centers the image horizontally */
+  max-width: 120px;     /* Adjust this value to make it smaller or larger */
+  height: auto;         /* Maintains the original aspect ratio */
+}
