@@ -206,9 +206,16 @@ a:active {
   }
 }
 
-.footer {
+
+
+.footer img {
   display: block;
-  margin: 3em auto;       /* Centers the image horizontally */
+  margin: 3em auto 0;       /* Centers the image horizontally */
   max-width: 160px;     /* Adjust this value to make it smaller or larger */
   height: auto;         /* Maintains the original aspect ratio */
+}
+
+a[href="#top"] {
+  display: block;
+  text-align: center;
 }
